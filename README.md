@@ -99,3 +99,21 @@ Passos:
 4. Faça push na branch configurada (`main`, `master` ou `work`).
 5. Aguarde o workflow "Deploy static site to GitHub Pages" finalizar.
 6. A URL de produção ficará disponível na seção de Pages do repositório.
+
+## 9) Novos assets visuais (OpenAI) e áudio da roleta
+Para esta versão, o projeto espera os seguintes arquivos locais:
+- `assets/wheel-realistic.png` (roleta hiper-realista no estilo do site)
+- `assets/casino-espanhol-luxo.png` (cenário de cassino espanhol chique, sem pessoas)
+- `assets/roulette-4s.mp3` (som da roleta com exatamente 4 segundos)
+
+### Prompts sugeridos para geração de imagem (OpenAI)
+1. **Roleta (primeiro plano)**
+   - "Hyper-realistic casino roulette wheel top view, luxury polished wood and brass, dramatic cinematic lighting, high detail, centered composition, no text, transparent/clean background look, style matching a dark-blue modern casino website UI"
+2. **Background do site**
+   - "Ultra realistic luxury Spanish casino interior, elegant architecture, warm golden lights, rich textures, empty scene, no people, no text, wide background composition for website hero"
+
+### Como cortar o áudio para 4 segundos
+Com FFmpeg:
+```bash
+ffmpeg -i "freesound_community-spinner-86695.mp3" -t 4 -acodec libmp3lame -q:a 2 assets/roulette-4s.mp3
+```
