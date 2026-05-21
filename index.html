@@ -13,25 +13,23 @@
 
       <section class="wheel-wrap" aria-label="Roleta com quatro nomes">
         <div class="pointer" aria-hidden="true"></div>
-        <svg id="wheel" class="wheel" viewBox="0 0 300 300" role="img" aria-label="Roleta">
-          <g id="wheelGroup">
-            <path class="slice" data-name="Glauco" d="M150 150 L150 0 A150 150 0 0 1 300 150 Z" fill="#ff6b6b" />
-            <path class="slice" data-name="Amanda" d="M150 150 L300 150 A150 150 0 0 1 150 300 Z" fill="#ffd166" />
-            <path class="slice" data-name="Paula" d="M150 150 L150 300 A150 150 0 0 1 0 150 Z" fill="#06d6a0" />
-            <path class="slice" data-name="Carlos" d="M150 150 L0 150 A150 150 0 0 1 150 0 Z" fill="#118ab2" />
 
-            <text x="225" y="85" class="label">Glauco</text>
-            <text x="215" y="230" class="label">Amanda</text>
-            <text x="75" y="230" class="label">Paula</text>
-            <text x="70" y="85" class="label">Carlos</text>
-          </g>
-        </svg>
+        <div id="wheel" class="wheel" role="img" aria-label="Roleta realista">
+          <img src="assets/wheel-realistic.png" alt="Roleta realista" class="wheel-image" />
+
+          <div class="name name-0" data-name="Glauco"><span>Glauco</span></div>
+          <div class="name name-1" data-name="Amanda"><span>Amanda</span></div>
+          <div class="name name-2" data-name="Paula"><span>Paula</span></div>
+          <div class="name name-3" data-name="Carlos"><span>Carlos</span></div>
+        </div>
       </section>
 
       <button id="spinButton" class="spin-btn">GIRE AGORA</button>
       <p id="result" class="result">Clique no botão para girar.</p>
       <p id="cycleInfo" class="cycle">Ciclo: 0/4</p>
       <ol id="history" class="history"></ol>
+
+      <audio id="spinAudio" preload="auto" src="assets/roulette-4s.mp3"></audio>
     </main>
 
     <script src="script.js"></script>
